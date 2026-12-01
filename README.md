@@ -1,5 +1,8 @@
 # mealman
 
+> **Note:** this README was written by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by
+> reading the code. The original project notes and the 2022 code are the maintainer's; corrections welcome.
+
 Meal manager for calorie counting: a small tool I wrote for myself because the existing apps were expensive and
 wanted me to log more than I wanted to log. It is deliberately minimal — a CSV of foods, a CSV meal plan, and a
 number that tells you whether today works.
@@ -84,7 +87,3 @@ shelling out to the CLI and re-parsing its printed output.
 
 MIT.
 
----
-
-<sub>This README was written by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by reading
-the code. Original project notes and the 2022 code are the maintainer's; corrections welcome.</sub>
